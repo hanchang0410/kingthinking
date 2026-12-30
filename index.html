@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>킹띵킹 아이디어 보드</title>
+<meta name="claude:search" content="A Korean brainstorming board for ad campaign ideas, like a bold mind map on a white dotted board. People connect cards with curved arrows, add loose text, memos, pencil strokes, 3D emoji stickers and their own images, pick colours, and change the board background. A side panel finds Korean synonyms, similar-feeling words, antonyms and similar-sounding words, gives random word pairs and prompt cards, and turns the map into an outline. Also: mindmap, whiteboard, thesaurus, Kinopio-like, Excalidraw-like.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Nanum+Brush+Script&family=Nanum+Pen+Script&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{--paper:#fff;--ink:#17171a;--soft:#66666f;--rule:#e4e4e9;--coral:#ff3d2e;--tint:#f0f0f3;--panel:#fff;--pre:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:16px/1.5 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) auto;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;border-radius:9px;padding:6px 10px;min-height:36px}
+button:hover{background:var(--tint)}
+button:disabled{opacity:.35;cursor:default;background:none}
+:focus-visible{outline:2.5px solid var(--coral);outline-offset:1px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{grid-column:1/-1;display:flex;align-items:center;gap:4px;padding:6px 12px;border-bottom:1.5px solid var(--rule);background:var(--panel);z-index:5}
+h1{font:400 30px/1 "Nanum Brush Script",cursive;margin:0 8px 0 2px;color:var(--ink);white-space:nowrap}
+#bname{flex:0 1 240px;border:0;border-bottom:1.5px solid transparent;background:none;padding:5px 4px;font-size:16px;text-overflow:ellipsis}
+#bname:hover,#bname:focus{border-color:var(--rule)}
+header .sp{flex:1}
+h1{display:flex;align-items:center;gap:6px;flex:none}.logo{height:46px;width:auto;display:block}h1 i{display:block;width:38px;height:38px;transform:rotate(-12deg)}
+header button{display:flex;gap:6px;align-items:center;white-space:nowrap}
+#openPanel[aria-expanded=true]{background:var(--tint)}
+.menu{position:fixed;z-index:30;background:var(--panel);border:1.5px solid var(--ink);border-radius:14px;padding:8px;width:290px;max-width:calc(100vw - 24px);max-height:75vh;overflow:auto;box-shadow:0 8px 24px #17171a26}
+.menu button{width:100%;text-align:left;min-height:40px;display:block;overflow-wrap:anywhere}
+.menu button[aria-current=true]{background:var(--tint)}
+.menu hr{border:0;border-top:1.5px solid var(--rule);margin:6px 4px}
+.menu p{margin:4px 10px;font-size:13px;color:var(--soft)}
+@media(max-width:640px){header .t{display:none}h1{font-size:25px;margin:0 8px 0 0}h1{gap:3px}h1 i{width:28px;height:28px}.logo{height:37px}#bname{flex:1 1 60px}header .sp{display:none}header{padding:4px 6px;gap:0}header button{padding:6px 5px;min-height:44px;flex:none}}
+</style>
+<header>
+  <h1><i id="crown" aria-hidden="true"></i><svg class="logo" role="img" aria-label="킹띵킹 Kingthinking" viewBox="76 -1644 5308 2366"><path fill="currentColor" d="M1044 -1540H168V-1312H736C731 -1271 722 -1231 710 -1192L76 -1174L114 -954L582 -988C480 -883 319 -797 76 -734L180 -506C808 -684 1044 -1020 1044 -1540ZM1590 -1642H1302V-566H1590ZM3370 -1644H3088V-560H3370ZM2366 -1498H1866V-642H1964C2132 -642 2246 -646 2394 -676L2374 -904C2290 -888 2216 -880 2136 -876V-1268H2366ZM2966 -1498H2444V-652H2550C2756 -650 2870 -650 3016 -680L2994 -908C2900 -888 2820 -881 2716 -880V-1268H2966ZM4548 -1540H3672V-1312H4240C4235 -1271 4226 -1231 4214 -1192L3580 -1174L3618 -954L4086 -988C3984 -883 3823 -797 3580 -734L3684 -506C4312 -684 4548 -1020 4548 -1540ZM5094 -1642H4806V-566H5094ZM771 318H887V183L936 123L1061 318H1200L1021 45L1197 -176H1060L894 35H887V-176H771ZM1229 318H1344V-52H1229ZM1287 -96C1320 -96 1347 -121 1347 -152C1347 -182 1320 -207 1287 -207C1254 -207 1228 -182 1228 -152C1228 -121 1254 -96 1287 -96ZM1519 106C1519 63 1545 37 1583 37C1621 37 1644 62 1644 104V318H1758V82C1759 -2 1708 -57 1630 -57C1575 -57 1534 -30 1517 15H1513V-52H1404V318H1519ZM1988 465C2099 465 2175 415 2175 320V-52H2060V11H2057C2043 -22 2011 -57 1952 -57C1874 -57 1804 2 1804 132C1804 257 1870 314 1952 314C2008 314 2043 287 2057 254H2061V319C2061 367 2033 384 1991 384C1955 384 1930 373 1925 346H1813C1819 417 1882 465 1988 465ZM1991 229C1947 229 1922 193 1922 132C1922 73 1946 33 1991 33C2036 33 2061 71 2061 132C2061 193 2036 229 1991 229ZM2441 -52H2374V-141H2259V-52H2209V32H2259V215C2258 290 2307 324 2389 324C2416 324 2435 321 2446 320V232C2433 232 2414 234 2405 233C2385 232 2374 226 2374 202V32H2441ZM2602 106C2602 63 2628 37 2666 37C2705 37 2727 62 2727 104V318H2842V82C2842 -2 2791 -57 2713 -57C2658 -57 2619 -30 2602 15H2598V-176H2486V318H2602ZM2900 318H3016V-52H2900ZM2958 -96C2991 -96 3018 -121 3018 -152C3018 -182 2991 -207 2958 -207C2925 -207 2899 -182 2899 -152C2899 -121 2925 -96 2958 -96ZM3191 106C3191 63 3216 37 3254 37C3292 37 3315 62 3315 104V318H3429V82C3430 -2 3379 -57 3301 -57C3246 -57 3206 -30 3188 15H3184V-52H3075V318H3191ZM3488 318H3603V205L3627 176L3718 318H3851L3713 109L3846 -52H3715L3608 82H3603V-176H3488ZM3873 318H3989V-52H3873ZM3931 -96C3964 -96 3991 -121 3991 -152C3991 -182 3964 -207 3931 -207C3899 -207 3872 -182 3872 -152C3872 -121 3899 -96 3931 -96ZM4164 106C4164 63 4189 37 4227 37C4265 37 4288 62 4288 104V318H4403V82C4403 -2 4352 -57 4274 -57C4220 -57 4179 -30 4162 15H4158V-52H4048V318H4164ZM4633 465C4743 465 4819 415 4819 320V-52H4704V11H4701C4687 -22 4655 -57 4596 -57C4518 -57 4448 2 4448 132C4448 257 4515 314 4597 314C4652 314 4687 287 4702 254H4706V319C4706 367 4677 384 4635 384C4599 384 4574 373 4569 346H4457C4463 417 4526 465 4633 465ZM4635 229C4591 229 4566 193 4566 132C4566 73 4590 33 4635 33C4681 33 4706 71 4706 132C4706 193 4680 229 4635 229Z"/><path d="M288 107C288 -340 940 -426 2795 -426C4650 -426 5302 -340 5302 107C5302 554 4650 640 2795 640C940 640 288 554 288 107Z" fill="none" stroke="currentColor" stroke-width="165"/></svg></h1>
+  <input id="bname" aria-label="보드 이름" maxlength="60">
+  <button id="menuBtn" aria-haspopup="true" aria-expanded="false"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="t">보드·저장</span></button>
+  <span class="sp"></span>
+  <button id="undo" title="되돌리기 (Ctrl+Z)" aria-label="되돌리기"><svg class="i" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+  <button id="redo" title="다시 실행 (Ctrl+Shift+Z)" aria-label="다시 실행"><svg class="i" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+  <button id="tidy" title="연결을 따라 가지를 가지런히 놓기"><svg class="i" viewBox="0 0 24 24"><path d="M3 9h6v6H3zM15 3h6v5h-6zM15 16h6v5h-6zM9 12h3V5.5h3M12 12v6.5h3"/></svg><span class="t">가지런히</span></button>
+  <button id="openPanel" aria-label="단어 찾기" aria-expanded="true"><svg class="i" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></svg><span>단어<span class="t"> 찾기</span></span></button>
+  <claude-share></claude-share>
+</header>
+
+<style>
+#stage{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;cursor:default;outline-offset:-2px;--g:#17171a17;--d:#17171a33;background-color:#fff}
+#stage.dark{--g:#ffffff24;--d:#ffffff45}
+#stage[data-p=grid]{background-image:linear-gradient(var(--g) 1px,transparent 1px),linear-gradient(90deg,var(--g) 1px,transparent 1px)}
+#stage[data-p=dot]{background-image:radial-gradient(circle at 1.2px 1.2px,var(--d) 1.2px,transparent 1.6px)}
+#stage.dropping{outline:4px dashed var(--coral);outline-offset:-10px}
+#bg{position:absolute;inset:0;pointer-events:none}
+#stage:focus-visible{outline:2px solid #ff3d2e40}
+#stage[data-tool=card],#stage[data-tool=plain],#stage[data-tool=memo],#stage[data-tool=pen]{cursor:crosshair}
+#stage.pan{cursor:grabbing}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+#lines{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible}
+#lines .hit{stroke:transparent;stroke-width:22;fill:none;cursor:pointer;pointer-events:stroke}
+#lines .ln{fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#lines .on{stroke:var(--coral);opacity:.22;fill:none;stroke-linecap:round;pointer-events:none}
+.n{position:absolute;white-space:pre-wrap;overflow-wrap:anywhere;word-break:keep-all;width:max-content;max-width:300px;text-align:center;line-height:1.18;padding:9px 18px;cursor:grab}
+.n.plain{padding:4px 8px}
+.n.memo{text-align:left;padding:16px 16px 20px;min-width:130px;max-width:220px;line-height:1.25}
+.n.bold,.n.fill{padding:13px 26px}
+.n.f-gaegu{font-family:var(--pre);font-weight:600;letter-spacing:-.02em}.n.f-pen{font-family:"Nanum Pen Script",cursive}.n.f-brush{font-family:"Nanum Brush Script",cursive}
+.n.f-gaegu.bold,.n.f-gaegu.fill{font-weight:800}
+.n.emoji,.n.img{padding:0;max-width:none}
+.pic{width:100%;height:100%;pointer-events:none}
+.emoji .pic,.em,#emoGrid i,h1 i{background-image:var(--sp);background-repeat:no-repeat}
+.em{position:absolute;transform:rotate(-10deg);pointer-events:none}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.img .pic{font:14px var(--pre);color:var(--soft);overflow:hidden}
+.s-sticker .pic{background:#fff;padding:var(--f);border-radius:calc(var(--f)*1.7);box-shadow:0 5px 14px #0000003d}.s-sticker img{border-radius:calc(var(--f)*.7)}
+.s-polaroid .pic{background:#fff;padding:6% 6% 18%;border-radius:3px;box-shadow:0 5px 14px #0000003d}
+.s-round .pic{border-radius:9%/auto;border-radius:24px}.s-circle .pic{border-radius:50%}
+.grow{position:absolute;right:-13px;bottom:-13px;width:30px;height:30px;min-height:0;padding:0;opacity:0;cursor:nwse-resize;z-index:3;display:grid;place-items:center}
+.grow:hover{background:none}.grow::before{content:"";width:14px;height:14px;border:3px solid var(--coral);background:#fff;border-radius:4px}
+.n.sel .grow{opacity:1}
+.photo .n.plain .tx{-webkit-text-stroke:.28em #fff;paint-order:stroke fill;stroke-linejoin:round}
+.photo .n.plain.f-pen .tx,.photo .n.plain.f-brush .tx{-webkit-text-stroke:0;text-shadow:0.09em 0em 0 #fff,-0.09em 0em 0 #fff,0em 0.09em 0 #fff,0em -0.09em 0 #fff,0.065em 0.065em 0 #fff,-0.065em 0.065em 0 #fff,0.065em -0.065em 0 #fff,-0.065em -0.065em 0 #fff,0.045em 0.08em 0 #fff,-0.045em 0.08em 0 #fff,0.045em -0.08em 0 #fff,-0.045em -0.08em 0 #fff}
+.n>svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;z-index:-1;pointer-events:none}
+.n{isolation:isolate}
+.n .tx{min-width:12px;min-height:1em;outline:0}
+.n.edit{cursor:text}.n.edit .tx{user-select:text;-webkit-user-select:text}
+.n .tx:empty::before{content:"여기에 쓰기";color:#8a8077}
+.n.sel::after,.n.drop::after{content:"";position:absolute;inset:-6px;border:2px dashed var(--coral);border-radius:14px;pointer-events:none}
+.n.drop::after{border-style:solid}
+.dot{position:absolute;right:-15px;top:50%;width:30px;height:30px;margin-top:-15px;padding:0;min-height:0;border-radius:50%;display:grid;place-items:center;opacity:0;cursor:crosshair;z-index:2}
+.dot:hover{background:none}
+.dot::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid #fff;background:var(--coral)}
+.n:hover .dot,.n.sel .dot{opacity:1}.n.edit .dot{display:none}
+#marq{position:absolute;border:1.5px dashed var(--coral);background:#ff3d2e14;pointer-events:none}
+#tools{position:absolute;left:12px;top:12px;display:grid;gap:2px;background:var(--panel);border:1.5px solid var(--ink);border-radius:14px;padding:4px;z-index:3}
+#tools button{display:grid;justify-items:center;gap:1px;padding:5px 6px;min-width:46px;min-height:46px;font-size:13px;line-height:1.1}
+#tools button[aria-pressed=true]{background:var(--ink);color:#fff}
+#tools [data-t=fold]{min-height:40px;color:var(--soft)}#tools:not(.min) [data-t=fold]{border-bottom:1.5px solid var(--rule);border-radius:9px 9px 0 0}#tools.min button:not([data-t=fold]){display:none}#tools.min [data-t=fold]{min-height:46px;color:var(--ink)}#tools [data-t=fold].on{background:var(--ink);color:#fff}
+#zoom{position:absolute;right:12px;top:12px;display:flex;background:var(--panel);border:1.5px solid var(--rule);border-radius:12px;z-index:3;font-size:14px}
+#zoom button{padding:4px 9px}
+#insp{position:absolute;left:calc(50% + 34px);bottom:14px;transform:translateX(-50%);max-width:calc(100% - 92px);width:max-content;background:var(--panel);border:1.5px solid var(--ink);border-radius:16px;padding:7px 10px;z-index:4;display:flex;flex-wrap:wrap;gap:5px 10px;justify-content:center;box-shadow:0 6px 20px #17171a1f}
+#insp.up{bottom:auto;top:58px}
+#insp .g{display:flex;align-items:center;gap:3px;flex-wrap:wrap;justify-content:center}
+#insp button{font-size:14px;padding:4px 9px}
+#insp button[aria-pressed=true]{background:var(--ink);color:#fff}
+#insp .sw{width:28px;height:28px;min-height:0;padding:0;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 0 1px var(--rule)}
+#insp .sw[aria-pressed=true]{box-shadow:0 0 0 2.5px var(--ink)}
+#insp input[type=color]{width:34px;height:32px;padding:0;border:0;background:none;cursor:pointer}
+#hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);color:var(--soft);font-size:14px;text-align:center;pointer-events:none;background:#ffffffe0;border-radius:8px;padding:2px 8px}
+#toast{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:8px 14px;z-index:6;font-size:15px;max-width:80%}
+#toast button{color:#ffc9b8;text-decoration:underline;min-height:0;padding:0 4px;background:none}
+@media(max-width:640px){#hint{display:none}#insp{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}#insp .g{flex-wrap:nowrap;flex:none}#insp button{min-height:44px;white-space:nowrap}#insp .sw{width:34px;height:34px;min-height:34px}}
+</style>
+<main id="stage" tabindex="0" aria-label="아이디어 보드" data-tool="select">
+  <div id="bg" hidden></div>
+  <div id="world"><svg id="lines" aria-hidden="true"></svg><div id="nodes"></div></div>
+  <div id="marq" hidden></div>
+  <div id="tools" role="toolbar" aria-label="도구"></div>
+  <div id="zoom"><button id="zo" aria-label="축소">−</button><button id="zf" title="전체 보기">100%</button><button id="zi" aria-label="확대">+</button></div>
+  <div id="insp" role="toolbar" aria-label="모양 바꾸기" hidden></div>
+  <div id="hint">빈 곳을 더블클릭하면 새 카드, 카드의 빨간 점을 끌면 연결, Tab을 누르면 가지가 뻗어요</div>
+  <div id="toast" role="status" hidden></div>
+</main>
+
+<style>
+#panel{width:350px;border-left:1.5px solid var(--rule);background:var(--panel);display:grid;grid-template-rows:auto minmax(0,1fr);z-index:4}
+#tabs{display:flex;border-bottom:1.5px solid var(--rule);padding:0 8px}
+#tabs button{flex:1;border-radius:0;min-height:46px;border-bottom:3px solid transparent;margin-bottom:-1.5px;color:var(--soft)}
+#tabs button[aria-selected=true]{color:var(--ink);border-color:var(--coral)}
+.tab{overflow-y:auto;padding:14px 16px 28px}
+.tab h2,.ask,.chip{letter-spacing:-.02em}
+.tab h2{font:800 19px/1.25 var(--pre);margin:22px 0 5px}
+.tab h2:first-child{margin-top:0}
+.tab p{margin:0 0 8px;font-size:14px;color:var(--soft)}
+#find{display:flex;gap:6px}
+#q{flex:1;border:1.5px solid var(--ink);border-radius:12px;padding:8px 12px;min-height:44px;font-size:17px;background:#fff}
+.go{background:var(--ink);color:#fff;min-height:44px;padding:6px 16px}
+.go:hover{background:#3a3a42}
+.ghost{border:1.5px solid var(--ink);min-height:44px;padding:6px 14px}
+#trail{display:flex;flex-wrap:wrap;gap:0 2px;margin-top:6px;font-size:14px;color:var(--soft)}
+#trail button{font-size:14px;padding:2px 6px;min-height:30px;text-decoration:underline;text-underline-offset:3px}
+#word{font:400 46px/1.05 "Nanum Pen Script",cursive;margin:12px 0 8px;color:var(--ink);overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:7px 6px}
+.chip{display:inline-flex;background:color-mix(in srgb,var(--k) 11%,#fff);border-radius:20px;overflow:hidden;color:color-mix(in srgb,var(--k) 78%,#000)}
+.chip button{border-radius:0;color:inherit;font:650 16px/1.1 var(--pre);padding:5px 4px 5px 12px;min-height:36px}
+.chip button+button{padding:5px 11px 5px 6px;font-size:20px}
+.chip button:hover{background:color-mix(in srgb,var(--k) 24%,#fff)}
+#ext{margin-top:20px;font-size:14px;color:var(--soft)}#ext a{color:var(--ink)}
+.combo{font:400 40px/1.15 "Nanum Pen Script",cursive;margin:8px 0 10px;color:#2456ff;overflow-wrap:anywhere}
+.ask{font:750 20px/1.4 var(--pre);margin:8px 0 10px;word-break:keep-all}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+#frames{display:grid;gap:6px}
+#frames button{text-align:left;border:1.5px solid var(--rule);padding:9px 13px;line-height:1.35}
+#frames small{display:block;font-size:13px;color:var(--soft)}
+#outline ul{list-style:none;margin:0;padding-left:16px;border-left:1.5px solid var(--rule)}
+#outline>ul{padding:0;border:0;margin-bottom:12px}
+#outline button{text-align:left;min-height:34px;padding:4px 8px;overflow-wrap:anywhere;line-height:1.35}
+#outline>ul>li>button{font:750 18px/1.25 var(--pre)}
+#aiOut li{margin-bottom:6px}
+#emoCats{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
+#emoCats button,.seg button{font-size:14px;padding:4px 10px;background:var(--tint)}
+#emoCats button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+#emoQ{width:100%;border:1.5px solid var(--ink);border-radius:12px;padding:6px 12px;min-height:42px;background:#fff}
+#emoGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:4px;min-height:120px;align-content:start}
+#emoGrid button{padding:5px;aspect-ratio:1}#emoGrid i{display:block;width:100%;height:100%;transition:transform .12s}#emoGrid button:hover i{transform:scale(1.18) rotate(-6deg)}#emoGrid p{grid-column:1/-1}
+#bgCols{display:flex;flex-wrap:wrap;gap:8px}#bgCols button{width:36px;height:36px;padding:0;border-radius:50%;border:1.5px solid #c9c9d1}#bgCols button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.seg{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:10px}.seg span{font-size:14px;color:var(--soft);width:3.4em}
+#bgAny{width:44px;height:36px;padding:0;border:0;background:none;cursor:pointer}#bgOp{flex:1;accent-color:var(--ink);min-height:36px}
+#closeP{display:none!important}
+@media(max-width:900px){#panel{width:300px}}
+@media(max-width:640px){#panel{position:fixed;left:0;right:0;bottom:0;width:auto;height:56%;border:0;border-top:2px solid var(--ink);border-radius:18px 18px 0 0;overflow:hidden;z-index:10}#closeP{display:block!important;flex:0 0 48px!important;font-size:22px}.chip button{min-height:42px}}
+</style>
+<aside id="panel" aria-label="발상 도우미">
+  <div id="tabs" role="tablist">
+    <button role="tab" id="t-word" aria-controls="p-word">단어</button>
+    <button role="tab" id="t-spark" aria-controls="p-spark">자극</button>
+    <button role="tab" id="t-deco" aria-controls="p-deco">꾸미기</button>
+    <button role="tab" id="t-sort" aria-controls="p-sort">정리</button>
+    <button id="closeP" aria-label="닫기">×</button>
+  </div>
+  <section class="tab" id="p-word" role="tabpanel" aria-labelledby="t-word">
+    <form id="find"><input id="q" type="search" placeholder="단어를 넣어 보세요" aria-label="찾을 단어" autocomplete="off" maxlength="20"><button class="go">찾기</button></form>
+    <div id="trail"></div>
+    <div id="res" aria-live="polite"><p style="margin-top:14px">단어장을 펼치는 중이에요…</p></div>
+  </section>
+  <section class="tab" id="p-spark" role="tabpanel" aria-labelledby="t-spark" hidden>
+    <h2>낯선 조합</h2><p>상관없는 단어 둘을 붙여 보세요. 억지로 잇는 순간 아이디어가 나와요.</p>
+    <div class="combo" id="combo"></div>
+    <div class="row"><button class="go" id="mix">다시 섞기</button><button class="ghost" id="mixAdd">보드에 놓기</button></div>
+    <h2>질문 카드</h2>
+    <div class="ask" id="ask"></div>
+    <div class="row"><button class="go" id="askNext">다음 질문</button><button class="ghost" id="askAdd">메모로 붙이기</button></div>
+    <div id="aiBoard" hidden><h2>내 보드에 대한 질문</h2><p>Claude가 지금 보드를 읽고 빈틈을 물어봐요.</p><button class="ghost" id="aiAsk">질문 받기</button><ul id="aiOut" style="padding-left:18px"></ul></div>
+    <h2>생각 틀</h2><p>누르면 보드에 가지가 펼쳐져요.</p>
+    <div id="frames"></div>
+  </section>
+  <section class="tab" id="p-deco" role="tabpanel" aria-labelledby="t-deco" hidden>
+    <h2>3D 이모지</h2><p>카드를 고르고 누르면 카드에 달리고, 고르지 않으면 스티커로 붙어요.</p>
+    <input id="emoQ" type="search" placeholder="이모지 이름 찾기" aria-label="이모지 이름 찾기" autocomplete="off">
+    <div id="emoCats"></div><div id="emoGrid"></div>
+    <h2>그림</h2><p>보드에 끌어다 놓거나 복사해서 붙여넣어도 돼요.</p>
+    <button class="go" id="imgAdd">그림 넣기</button>
+    <h2 id="bgHead">배경</h2><p>지금 보드에만 적용돼요.</p>
+    <div id="bgCols"></div>
+    <div class="seg"><span>다른 색</span><input type="color" id="bgAny" aria-label="배경색 직접 고르기"></div>
+    <div class="seg"><span>무늬</span><div id="bgPat" class="row"><button data-p="dot">점</button><button data-p="grid">모눈</button><button data-p="none">없음</button></div></div>
+    <div class="row" style="margin-top:12px"><button class="ghost" id="bgUp">내 그림을 배경으로</button></div>
+    <div id="bgImgOpt" hidden>
+      <div class="seg"><span>채우기</span><div id="bgFit" class="row"><button data-f="cover">화면 가득</button><button data-f="tile">타일로 반복</button></div></div>
+      <div class="seg"><span>진하기</span><input type="range" id="bgOp" min="10" max="100" step="5" aria-label="배경 그림 진하기"></div>
+      <button class="ghost" id="bgOff" style="margin-top:8px">배경 그림 빼기</button>
+    </div>
+    <p style="margin-top:22px">3D 이모지: Microsoft Fluent Emoji (MIT)</p>
+  </section>
+  <section class="tab" id="p-sort" role="tabpanel" aria-labelledby="t-sort" hidden>
+    <h2>한눈에 정리</h2><p>연결된 순서대로 읽는 개요예요. 누르면 그 카드로 이동해요.</p>
+    <div class="row" style="margin-bottom:12px"><button class="go" id="copyOut">글로 복사</button></div>
+    <div id="outline"></div>
+  </section>
+</aside>
+<div id="menu" class="menu" hidden></div>
+<input type="file" id="file" accept=".json,application/json" hidden aria-label="보드 파일">
+<input type="file" id="imgFile" accept="image/*" multiple hidden aria-label="넣을 그림"><input type="file" id="bgFile" accept="image/*" hidden aria-label="배경 그림">
+<script src="emoji.js"></script>
+<script src="words.js"></script>
+<script src="board.js"></script>
+</body>
+</html>
